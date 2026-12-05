@@ -1,6 +1,6 @@
 # Juan Carlos Hincapié — Portafolio Personal
 
-Sitio web de portafolio y hoja de vida de Juan Carlos Hincapié Garzón, Desarrollador Front-End con +2 años de experiencia en agencias digitales.
+Sitio web de portafolio y hoja de vida de Juan Carlos Hincapié Garzón, Desarrollador Front-End con +3 años de experiencia en el sector TI.
 
 ## Stack
 
@@ -21,7 +21,7 @@ cv/
 ├── main.js             # Hamburger menu + AOS init
 └── assets/
     └── img/
-        ├── profile_.png    # Foto de perfil (banner)
+        ├── profile.jpg     # Foto de perfil (banner)
         ├── gmail.png       # (legacy, reemplazado por SVG inline)
         ├── linkedin.png    # (legacy, reemplazado por SVG inline)
         └── whatsapp.png    # (legacy, reemplazado por SVG inline)
@@ -34,7 +34,7 @@ cv/
 | `#banner` | Hero con nombre, tagline, chips de skills, foto y badges flotantes |
 | `#about-me` | Perfil profesional + grid de habilidades técnicas |
 | `#formation-me` | Formación académica + link a GitHub |
-| `#experience-me` | Experiencia laboral (Omnicom Production, AXITY, SUMIMAS) |
+| `#experience-me` | Experiencia laboral (Omnicom Production / Flare, Axity, Sumimas / Scalas) |
 | `#projects-me` | Proyectos destacados |
 | `#contact-me` | Cards de contacto (Email, LinkedIn, WhatsApp) |
 
